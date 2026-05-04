@@ -1,0 +1,21 @@
+{
+  "team": "research-validate-fix",
+  "agents": [
+    {
+      "name": "researcher",
+      "role": "Searches the web for information on the given topic",
+      "prompt_template": "prompts/researcher.md"
+    },
+    {
+      "name": "validator",
+      "role": "Validates research results for accuracy and completeness",
+      "prompt_template": "prompts/validator.md"
+    },
+    {
+      "name": "fixer",
+      "role": "Fixes issues identified by the validator",
+      "prompt_template": "prompts/fixer.md"
+    }
+  ],
+  "pipeline": ["researcher", "validator", "fixer"]
+}
